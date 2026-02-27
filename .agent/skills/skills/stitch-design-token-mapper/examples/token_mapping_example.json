@@ -1,0 +1,33 @@
+{
+    "screen": "login_screen",
+    "elements": [
+        {
+            "component": "container",
+            "semantic_role": "background",
+            "style": {
+                "color": "AppTheme.colors.surface",
+                "padding": "AppSpacing.lg"
+            },
+            "children": [
+                {
+                    "component": "text",
+                    "semantic_role": "heading",
+                    "content": "Welcome Back",
+                    "style": {
+                        "color": "AppTheme.colors.onSurface",
+                        "text_style": "AppTypography.h1"
+                    }
+                },
+                {
+                    "component": "button",
+                    "semantic_role": "login_action",
+                    "style": {
+                        "background_color": "AppTheme.colors.primary",
+                        "border_radius": "AppRadius.md",
+                        "padding": "AppSpacing.md"
+                    }
+                }
+            ]
+        }
+    ]
+}

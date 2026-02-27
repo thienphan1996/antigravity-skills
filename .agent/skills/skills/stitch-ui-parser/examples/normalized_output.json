@@ -1,0 +1,31 @@
+{
+  "screen": "profile_screen",
+  "layout": {
+    "type": "column",
+    "scrollable": true,
+    "children": [
+      {
+        "type": "image",
+        "semantic_role": "avatar",
+        "style_token": "avatar_large"
+      },
+      {
+        "type": "text",
+        "semantic_role": "title",
+        "style_token": "typography_heading"
+      },
+      {
+        "type": "button",
+        "semantic_role": "primary_action",
+        "interaction": {
+          "action": "navigate",
+          "target": "edit_profile"
+        }
+      }
+    ]
+  },
+  "reusable_candidates": [
+    "profile_header",
+    "primary_button"
+  ]
+}
